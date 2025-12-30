@@ -1,0 +1,158 @@
+.navbar {
+  background: linear-gradient(90deg, #6219f4, #38f609);
+  /* background: linear-gradient(90deg, #0a0a0a, #3a4836); */
+  box-shadow: 0 4px 15px rgba(218, 165, 32, 0.3);
+}
+
+
+.brand {
+  color: #fff307 ; 
+  font-weight: 700;
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+
+.brand:hover {
+  color: #2fec25 !important;
+}
+
+
+.signup {
+  background: #d4af37;
+  color: #000;
+  border: none;
+  padding: 6px 18px;
+  border-radius: 20px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.signup:hover {
+  background: #ffd700;
+  transform: translateY(-2px);
+}
+
+
+.loginbtn {
+  background: transparent;
+  color: #07084c;
+  border: 2px solid #f94315;
+  padding: 6px 18px;
+  border-radius: 20px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.loginbtn:hover {
+  background: #cce414;
+  color: #000;
+  transform: translateY(-2px);
+}
+
+button {
+  outline: none;
+}
+
+/* Footer styles------------------------------ */
+
+/* Footer background */
+.footers {
+  background: linear-gradient(90deg, #000000, #1a1a1a);
+  border-top: 1px solid rgba(212, 175, 55, 0.4);
+  color: #e0e0e0;
+  font-size: 0.95rem;
+}
+
+/* Footer text */
+.footers p {
+  margin: 0;
+  color: #cccccc;
+}
+
+/* Highlighted name */
+.footers span {
+  color: #d4af37;
+  font-weight: 600;
+}
+
+/* Hover effect on name */
+.footers span:hover {
+  color: #ffd700;
+  cursor: pointer;
+}
+
+/* Responsive alignment */
+@media (max-width: 768px) {
+  .footers p {
+    text-align: center;
+    margin-bottom: 6px;
+  }
+}
+
+/* ----------------- */
+/* Home section background */
+.home {
+  width: 100%;
+  min-height: 100vh;
+  background-image:
+    linear-gradient(
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.6)
+    ),
+    url('components/home_banner.avif');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+}
+
+/* Wrapper for text block */
+.homediv {
+  display: flex;
+  align-items: center;
+}
+
+/* Text box */
+.hometext {
+  width: 100%;
+  max-width: 520px;
+  padding: 30px;
+  background: rgba(0, 0, 0, 0.8);
+  color: whitesmoke;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+}
+
+/* Heading */
+.hometext h2 {
+  color: #d4af37;
+  font-weight: 700;
+  letter-spacing: 1px;
+  line-height: 1.4;
+}
+
+/* Responsive styles */
+@media (max-width: 992px) {
+  .hometext {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .home {
+    text-align: center;
+  }
+
+  .hometext {
+    margin: auto;
+    padding: 20px;
+  }
+
+  .hometext h2 {
+    font-size: 1.5rem;
+  }
+}
+
+
